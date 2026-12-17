@@ -1,0 +1,68 @@
+Arch Abduljalel Studio — License / الترخيص
+Copyright (c) 2026 Abduljalel. All rights reserved.
+جميع الحقوق محفوظة © 2026 عبد الجليل.
+
+────────────────────────────────────────
+
+English
+
+1. Free to use
+   You may download, install and use Arch Abduljalel Studio for free,
+   for personal and commercial work, including client projects.
+   The images you make with it are yours.
+
+2. Not allowed
+   Without written permission from the owner, you may not:
+   - sell, rent or charge for the plugin, alone or bundled with anything else;
+   - re-upload, share or publish the plugin file anywhere other than its
+     official download page;
+   - modify, decrypt, decompile or reverse-engineer the plugin;
+   - remove or change its name, logo, or this notice;
+   - publish the plugin, or a copy of it, under another name.
+
+3. Your own keys and outside services
+   The plugin works with services you sign up for yourself (such as Google
+   AI Studio and Cloudflare). You are responsible for your own keys, your
+   accounts with those services, and following their terms.
+
+4. No warranty
+   The plugin is provided "as is", without any warranty. The owner is not
+   responsible for any loss or damage that comes from using it.
+
+5. Changes
+   The owner may change these terms in later versions. Each version is
+   covered by the license that comes with it.
+
+Official download: GitHub — abdglelmasri/arch-abduljalel-studio (Releases)
+Instagram: @arch.abduljlel.m
+
+────────────────────────────────────────
+
+العربية
+
+١. الاستخدام مجاني
+   مسموح تنزيل إضافة Arch Abduljalel Studio وتركيبها واستخدامها مجاناً،
+   بالشغل الشخصي والتجاري، ومنها مشاريع العملاء.
+   الصور اللي بتطلّعها فيها ملكك.
+
+٢. الممنوع
+   بدون إذن مكتوب من صاحب الإضافة، ممنوع:
+   - بيع الإضافة أو تأجيرها أو أخذ مقابل عليها، لحالها أو مع أي شي تاني؛
+   - إعادة رفع ملف الإضافة أو مشاركته أو نشره بأي مكان غير صفحة التنزيل الرسمية؛
+   - تعديل الإضافة أو فك تشفيرها أو تفكيكها؛
+   - شيل أو تغيير اسمها أو شعارها أو هذا الإشعار؛
+   - نشر الإضافة أو نسخة منها باسم تاني.
+
+٣. مفاتيحك والخدمات الخارجية
+   الإضافة بتشتغل مع خدمات بتسجّل فيها بنفسك (مثل Google AI Studio وCloudflare).
+   انت المسؤول عن مفاتيحك وحساباتك بهالخدمات والالتزام بشروطها.
+
+٤. بدون ضمان
+   الإضافة مقدّمة «كما هي» بدون أي ضمان، وصاحبها مو مسؤول عن أي خسارة
+   أو ضرر بيصير من استخدامها.
+
+٥. التعديلات
+   صاحب الإضافة بيقدر يغيّر هالشروط بالنسخ الجاية، وكل نسخة إلها الترخيص اللي جاي معها.
+
+صفحة التنزيل الرسمية: GitHub — abdglelmasri/arch-abduljalel-studio (Releases)
+إنستغرام: @arch.abduljlel.m
