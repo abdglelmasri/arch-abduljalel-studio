@@ -5,5 +5,11 @@
   "notice": {
     "ar": "في نسخة جديدة من Arch Abduljalel Studio.",
     "en": "A new version of Arch Abduljalel Studio is out."
+  },
+  "3dsmax": {
+    "latest": "1.0.0",
+    "min": "1.0.0",
+    "url": "https://github.com/abdglelmasri/arch-abduljalel-studio/releases",
+    "notice": { "ar": "", "en": "" }
   }
 }
