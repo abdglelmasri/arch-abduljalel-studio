@@ -1,15 +1,18 @@
 {
-  "latest_version": "1.0.0",
+  "latest_version": "1.0.1",
   "min_version": "0.20.0",
   "update_url": "https://github.com/abdglelmasri/arch-abduljalel-studio/releases/latest",
   "notice": {
-    "ar": "في نسخة جديدة من Arch Abduljalel Studio.",
-    "en": "A new version of Arch Abduljalel Studio is out."
+    "ar": "في نسخة جديدة 1.0.1: تبويب «رندر بلان»، صورة ريفرنس، وإخراج فوري للمساقط.",
+    "en": "Version 1.0.1 is out: a Plan render tab, a style reference image, and instant plan styles."
   },
   "3dsmax": {
-    "latest": "1.0.0",
+    "latest": "1.0.1",
     "min": "1.0.0",
     "url": "https://github.com/abdglelmasri/arch-abduljalel-studio/releases",
-    "notice": { "ar": "", "en": "" }
+    "notice": {
+      "ar": "في نسخة جديدة 1.0.1: تبويب «رندر بلان»، صورة ريفرنس، وإخراج فوري للمساقط.",
+      "en": "Version 1.0.1 is out: a Plan render tab, a style reference image, and instant plan styles."
+    }
   }
 }
